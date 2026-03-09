@@ -1,0 +1,16 @@
+{
+  "name": "Snake Ultra 2026",
+  "short_name": "SnakeUltra",
+  "version": "1.0.0",
+  "description": "Сучасна змійка з бонусами та неоновою графікою",
+  "start_url": "index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
